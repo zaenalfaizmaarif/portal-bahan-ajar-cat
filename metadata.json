@@ -1,0 +1,6 @@
+{
+  "name": "Portal Bahan Ajar & Simulasi CAT TPP Kabupaten Subang",
+  "description": "Portal pembelajaran mandiri dan simulasi ujian CAT berbasis waktu bagi peserta Tenaga Pendamping Profesional (TPP) Kabupaten Subang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
